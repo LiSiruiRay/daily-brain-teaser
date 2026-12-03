@@ -391,3 +391,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 385 | [Loops in a Topological Group Commute](2026-11-17_am/question.md) | 2026-11-17 |
 | 386 | [The Ordered Square: Connected but Not Path-Connected](2026-11-17_pm/question.md) | 2026-11-17 |
 | 387 | [The Lost Boarding Pass](2026-11-18_am/question.md) | 2026-11-18 |
+| 388 | [Limits of Injective Holomorphic Maps Stay Injective](2026-12-03_am/question.md) | 2026-12-03 |
