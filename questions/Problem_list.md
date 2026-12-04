@@ -394,3 +394,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 388 | [Limits of Injective Holomorphic Maps Stay Injective](2026-12-03_am/question.md) | 2026-12-03 |
 | 389 | [Hadamard's Three Circles via a Powers Trick](2026-12-03_pm/question.md) | 2026-12-03 |
 | 390 | [Squares That Stay Squares After Adding One](2026-12-04_am/question.md) | 2026-12-04 |
+| 391 | [A Division That Always Comes Out Even](2026-12-04_pm/question.md) | 2026-12-04 |
