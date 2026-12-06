@@ -398,3 +398,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 392 | [The Integral That Is Secretly a Quotient Rule](2026-12-05_am/question.md) | 2026-12-05 |
 | 393 | [The Integral Fourier Hands You for Free](2026-12-05_pm/question.md) | 2026-12-05 |
 | 394 | [Indicator Regression: Fitted Probabilities Sum to One](2026-12-06_am/question.md) | 2026-12-06 |
+| 395 | [Gradient Descent Secretly Chooses the Smallest Solution](2026-12-06_pm/question.md) | 2026-12-06 |
