@@ -400,3 +400,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 394 | [Indicator Regression: Fitted Probabilities Sum to One](2026-12-06_am/question.md) | 2026-12-06 |
 | 395 | [Gradient Descent Secretly Chooses the Smallest Solution](2026-12-06_pm/question.md) | 2026-12-06 |
 | 396 | [Two Steps Forward, One Step Back: Rearranging the Alternating Harmonic Series](2026-12-07_am/question.md) | 2026-12-07 |
+| 397 | [Kempner's Series: Deleting the 9s](2026-12-07_pm/question.md) | 2026-12-07 |
