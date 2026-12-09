@@ -404,3 +404,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 398 | [Can the Möbius Band Retract onto Its Edge?](2026-12-08_am/question.md) | 2026-12-08 |
 | 399 | [Sperner's Lemma: A Rainbow Triangle Must Exist](2026-12-08_pm/question.md) | 2026-12-08 |
 | 400 | [Waiting for e: Two Stopping Rules, One Answer](2026-12-09_am/question.md) | 2026-12-09 |
+| 401 | [Birthday Holidays in Erewhon](2026-12-09_pm/question.md) | 2026-12-09 |
