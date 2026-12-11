@@ -407,3 +407,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 401 | [Birthday Holidays in Erewhon](2026-12-09_pm/question.md) | 2026-12-09 |
 | 402 | [The Cotangent That Counts the Integers](2026-12-10_am/question.md) | 2026-12-10 |
 | 403 | [The Bernoulli Numbers Only Look Small](2026-12-10_pm/question.md) | 2026-12-10 |
+| 404 | [How Negative Can a Square Be?](2026-12-11_am/question.md) | 2026-12-11 |
