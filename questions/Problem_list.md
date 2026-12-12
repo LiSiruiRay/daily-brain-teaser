@@ -410,3 +410,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 404 | [How Negative Can a Square Be?](2026-12-11_am/question.md) | 2026-12-11 |
 | 405 | [Four Points, All Odd Distances](2026-12-11_pm/question.md) | 2026-12-11 |
 | 406 | [The Integral That Swallows Its Own Square Root](2026-12-12_am/question.md) | 2026-12-12 |
+| 407 | [The Integral That Picks Out 1/n!](2026-12-12_pm/question.md) | 2026-12-12 |
