@@ -415,3 +415,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 409 | [Why Spectral Clustering Works: Counting Components with the Laplacian](2026-12-13_pm/question.md) | 2026-12-13 |
 | 410 | [Steinhaus's Theorem: Differences of a Fat Set Fill an Interval](2026-12-14_am/question.md) | 2026-12-14 |
 | 411 | [Small Steps Fill the Gap: The Limit Points of sin√n](2026-12-14_pm/question.md) | 2026-12-14 |
+| 412 | [GL_n(C) Is Connected, but GL_n(R) Is Not](2026-12-15_am/question.md) | 2026-12-15 |
