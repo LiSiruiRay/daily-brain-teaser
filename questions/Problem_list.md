@@ -417,3 +417,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 411 | [Small Steps Fill the Gap: The Limit Points of sin√n](2026-12-14_pm/question.md) | 2026-12-14 |
 | 412 | [GL_n(C) Is Connected, but GL_n(R) Is Not](2026-12-15_am/question.md) | 2026-12-15 |
 | 413 | [The Infinite-Dimensional Sphere Is Contractible](2026-12-15_pm/question.md) | 2026-12-15 |
+| 414 | [The Little End of the Stick](2026-12-16_am/question.md) | 2026-12-16 |
