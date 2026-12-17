@@ -419,3 +419,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 413 | [The Infinite-Dimensional Sphere Is Contractible](2026-12-15_pm/question.md) | 2026-12-15 |
 | 414 | [The Little End of the Stick](2026-12-16_am/question.md) | 2026-12-16 |
 | 415 | [The 100 Prisoners and the Cycle-Following Strategy](2026-12-16_pm/question.md) | 2026-12-16 |
+| 416 | [Real Only on the Real Line](2026-12-17_am/question.md) | 2026-12-17 |
