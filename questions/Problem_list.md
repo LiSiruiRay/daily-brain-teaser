@@ -422,3 +422,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 416 | [Real Only on the Real Line](2026-12-17_am/question.md) | 2026-12-17 |
 | 417 | [The Logarithm That Won't Go Away](2026-12-17_pm/question.md) | 2026-12-17 |
 | 418 | [Four Derivatives Can't All Conspire](2026-12-18_am/question.md) | 2026-12-18 |
+| 419 | [The Staircase Polynomial Avoids the Unit Disk](2026-12-18_pm/question.md) | 2026-12-18 |
