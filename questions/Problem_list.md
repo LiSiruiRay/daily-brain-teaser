@@ -424,3 +424,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 418 | [Four Derivatives Can't All Conspire](2026-12-18_am/question.md) | 2026-12-18 |
 | 419 | [The Staircase Polynomial Avoids the Unit Disk](2026-12-18_pm/question.md) | 2026-12-18 |
 | 420 | [The Cube That Splits Itself in Half](2026-12-19_am/question.md) | 2026-12-19 |
+| 421 | [Two Cylinders, No π](2026-12-19_pm/question.md) | 2026-12-19 |
