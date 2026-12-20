@@ -425,3 +425,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 419 | [The Staircase Polynomial Avoids the Unit Disk](2026-12-18_pm/question.md) | 2026-12-18 |
 | 420 | [The Cube That Splits Itself in Half](2026-12-19_am/question.md) | 2026-12-19 |
 | 421 | [Two Cylinders, No π](2026-12-19_pm/question.md) | 2026-12-19 |
+| 422 | [The Lasso Fit Is Unique Even When the Lasso Isn't](2026-12-20_am/question.md) | 2026-12-20 |
