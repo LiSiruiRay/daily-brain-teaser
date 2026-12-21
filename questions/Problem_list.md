@@ -427,3 +427,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 421 | [Two Cylinders, No π](2026-12-19_pm/question.md) | 2026-12-19 |
 | 422 | [The Lasso Fit Is Unique Even When the Lasso Isn't](2026-12-20_am/question.md) | 2026-12-20 |
 | 423 | [Data Piling: When Every Class Collapses to a Single Point](2026-12-20_pm/question.md) | 2026-12-20 |
+| 424 | [Half of a Reflection: f(f(x)) = −x](2026-12-21_am/question.md) | 2026-12-21 |
