@@ -429,3 +429,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 423 | [Data Piling: When Every Class Collapses to a Single Point](2026-12-20_pm/question.md) | 2026-12-20 |
 | 424 | [Half of a Reflection: f(f(x)) = −x](2026-12-21_am/question.md) | 2026-12-21 |
 | 425 | [Derivatives Cannot Jump: Darboux's Theorem](2026-12-21_pm/question.md) | 2026-12-21 |
+| 426 | [Punching Countably Many Holes in the Plane](2026-12-22_am/question.md) | 2026-12-22 |
