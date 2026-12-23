@@ -432,3 +432,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 426 | [Punching Countably Many Holes in the Plane](2026-12-22_am/question.md) | 2026-12-22 |
 | 427 | [Even Spheres Are Almost Rigid: Free Group Actions on S^{2n}](2026-12-22_pm/question.md) | 2026-12-22 |
 | 428 | [The Bug on the Cube](2026-12-23_am/question.md) | 2026-12-23 |
+| 429 | [Two Random Integers Are Coprime with Probability 6/π²](2026-12-23_pm/question.md) | 2026-12-23 |
