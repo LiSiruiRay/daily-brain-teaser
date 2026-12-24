@@ -433,3 +433,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 427 | [Even Spheres Are Almost Rigid: Free Group Actions on S^{2n}](2026-12-22_pm/question.md) | 2026-12-22 |
 | 428 | [The Bug on the Cube](2026-12-23_am/question.md) | 2026-12-23 |
 | 429 | [Two Random Integers Are Coprime with Probability 6/π²](2026-12-23_pm/question.md) | 2026-12-23 |
+| 430 | [An Elliptic Function Cannot Have Just One Simple Pole](2026-12-24_am/question.md) | 2026-12-24 |
