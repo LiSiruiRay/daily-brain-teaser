@@ -435,3 +435,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 429 | [Two Random Integers Are Coprime with Probability 6/π²](2026-12-23_pm/question.md) | 2026-12-23 |
 | 430 | [An Elliptic Function Cannot Have Just One Simple Pole](2026-12-24_am/question.md) | 2026-12-24 |
 | 431 | [Homeomorphic but Not Conformal: Punctured Disk vs Annulus](2026-12-24_pm/question.md) | 2026-12-24 |
+| 432 | [A Rotation That Steers Itself Toward π](2026-12-25_am/question.md) | 2026-12-25 |
