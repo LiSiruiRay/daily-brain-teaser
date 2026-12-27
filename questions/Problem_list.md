@@ -439,3 +439,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 433 | [Power Sums That Grow Too Slowly](2026-12-25_pm/question.md) | 2026-12-25 |
 | 434 | [The Integral That Undoes Its Own Square Root](2026-12-26_am/question.md) | 2026-12-26 |
 | 435 | [The Integral That Factors Out Its Own Power](2026-12-26_pm/question.md) | 2026-12-26 |
+| 436 | [Why Benjamini–Hochberg Controls the False Discovery Rate Exactly](2026-12-27_am/question.md) | 2026-12-27 |
