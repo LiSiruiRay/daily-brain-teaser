@@ -442,3 +442,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 436 | [Why Benjamini–Hochberg Controls the False Discovery Rate Exactly](2026-12-27_am/question.md) | 2026-12-27 |
 | 437 | [Smooth the Smooth, or Smooth the Residuals?](2026-12-27_pm/question.md) | 2026-12-27 |
 | 438 | [Landau's Inequality: A Bounded Function Cannot Have a Wild Slope](2026-12-28_am/question.md) | 2026-12-28 |
+| 439 | [Strict Peaks Are Countable](2026-12-28_pm/question.md) | 2026-12-28 |
