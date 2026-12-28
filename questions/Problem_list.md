@@ -441,3 +441,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 435 | [The Integral That Factors Out Its Own Power](2026-12-26_pm/question.md) | 2026-12-26 |
 | 436 | [Why Benjamini–Hochberg Controls the False Discovery Rate Exactly](2026-12-27_am/question.md) | 2026-12-27 |
 | 437 | [Smooth the Smooth, or Smooth the Residuals?](2026-12-27_pm/question.md) | 2026-12-27 |
+| 438 | [Landau's Inequality: A Bounded Function Cannot Have a Wild Slope](2026-12-28_am/question.md) | 2026-12-28 |
