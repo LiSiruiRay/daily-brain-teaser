@@ -444,3 +444,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 438 | [Landau's Inequality: A Bounded Function Cannot Have a Wild Slope](2026-12-28_am/question.md) | 2026-12-28 |
 | 439 | [Strict Peaks Are Countable](2026-12-28_pm/question.md) | 2026-12-28 |
 | 440 | [Cutting an Interval into Countably Many Closed Pieces](2026-12-29_am/question.md) | 2026-12-29 |
+| 441 | [Rotations of Space Form a Projective Space](2026-12-29_pm/question.md) | 2026-12-29 |
