@@ -447,3 +447,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 441 | [Rotations of Space Form a Projective Space](2026-12-29_pm/question.md) | 2026-12-29 |
 | 442 | [Are 1 and 2 in the Same Cycle?](2026-12-30_am/question.md) | 2026-12-30 |
 | 443 | [Bold Play Beats Cautious Play, and Nothing Beats Bold Play](2026-12-30_pm/question.md) | 2026-12-30 |
+| 444 | [Holomorphic Functions with Finite Energy on the Plane](2026-12-31_am/question.md) | 2026-12-31 |
