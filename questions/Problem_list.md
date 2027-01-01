@@ -449,3 +449,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 443 | [Bold Play Beats Cautious Play, and Nothing Beats Bold Play](2026-12-30_pm/question.md) | 2026-12-30 |
 | 444 | [Holomorphic Functions with Finite Energy on the Plane](2026-12-31_am/question.md) | 2026-12-31 |
 | 445 | [When |f| Only Sees |z|](2026-12-31_pm/question.md) | 2026-12-31 |
+| 446 | [Functions That Preserve Denominators](2027-01-01_am/question.md) | 2027-01-01 |
