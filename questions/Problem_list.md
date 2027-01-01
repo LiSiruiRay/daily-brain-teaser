@@ -450,3 +450,4 @@ Index of all brain teaser problems. Metadata (type, tags, solved, comments, etc.
 | 444 | [Holomorphic Functions with Finite Energy on the Plane](2026-12-31_am/question.md) | 2026-12-31 |
 | 445 | [When |f| Only Sees |z|](2026-12-31_pm/question.md) | 2026-12-31 |
 | 446 | [Functions That Preserve Denominators](2027-01-01_am/question.md) | 2027-01-01 |
+| 447 | [How Fast Can f Reach Zero?](2027-01-01_pm/question.md) | 2027-01-01 |
